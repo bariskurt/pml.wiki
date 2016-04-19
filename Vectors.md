@@ -20,4 +20,5 @@
     Vector v = Vector::Zeros(L);  // Vector of length L, all initialized to zero
 
     Vector v = Uniform::rand(L);  // Vector of length L, initialized randomly. 
-                                  // See Random for other available distributions.
+                                  // See Random for more information and other
+                                  // available distributions.
