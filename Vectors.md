@@ -22,3 +22,32 @@
     Vector v = Uniform::rand(L);  // Vector of length L, initialized randomly. 
                                   // See Random for more information and other
                                   // available distributions.
+
+## Value Access
+
+    double d = v(i)   // get the i^th element
+    v(i) = d+1;       // set the i^th element  
+
+## Algebra
+
+    v = 5;    // sets all elements to given scalar
+
+    v += 5;   // Addition, subtraction, multiplication and
+    v -= 5;   // division by a double scalar (in-place)
+    v *= 5;
+    v /= 5;
+
+    v += v2  // Element-wise addition, subtraction, multiplication 
+    v -= v2  // and division. (in place)
+    v *= v2
+    v /= v2
+
+    Vector w = v + 5;
+    Vector w = v - 5;
+    Vector w = v * 5;
+    Vector w = v / 5;
+
+    Vector w = v + v2;
+    Vector w = v - v2;
+    Vector w = v * v2;
+    Vector w = v / v2;
