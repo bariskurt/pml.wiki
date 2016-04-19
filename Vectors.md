@@ -56,9 +56,9 @@
 
 ## Save / Load / Print
 
-    std::cout << v1;         // Prints vector to stream cout.
+    std::cout << v;         // Prints vector to stream cout.
 
-    v1.Save(“filename.txt”)  // Saves vector to text file with precision 6.
+    v.Save(“filename.txt”)  // Saves vector to text file with precision of 6.
 
     Vector v2 = Vector::Load(“filename.txt”) // Creates a new vector from file.
 
