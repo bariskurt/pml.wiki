@@ -1,3 +1,5 @@
+## Vector Construction
+
     Vector v;                   // Empty vector
     
     Vector v(L);                // Vector of length L, initially garbage values
@@ -10,6 +12,8 @@
 
     Vector v(v2);               // Copy constructors 
     Vector v = v2;
+
+## Special Vectors
 
     Vector v = Vector::Ones(L);         // Vector of length L, all initialized to one.
 
