@@ -15,9 +15,9 @@
 
 ## Special Vectors
 
-    Vector v = Vector::Ones(L);         // Vector of length L, all initialized to one.
+    Vector v = Vector::Ones(L);   // Vector of length L, all initialized to one.
 
-    Vector v = Vector::Zeros(L);        // Vector of length L, all initialized to zero
+    Vector v = Vector::Zeros(L);  // Vector of length L, all initialized to zero
 
-    Vector v = Uniform::rand(L);        // Vector of length L, initialized randomly. See Random 
-                                        // for other available distributions.
+    Vector v = Uniform::rand(L);  // Vector of length L, initialized randomly. 
+                                  // See Random for other available distributions.
