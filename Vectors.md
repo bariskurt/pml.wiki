@@ -38,16 +38,16 @@
     v /= 5;
 
     v += v2  // Element-wise addition, subtraction, multiplication 
-    v -= v2  // and division. (in place)
+    v -= v2  // and division of vectors. (in place)
     v *= v2
     v /= v2
 
-    Vector w = v + 5;
-    Vector w = v - 5;
+    Vector w = v + 5;  // Addition, subtraction, multiplication and
+    Vector w = v - 5;  // division by scalar. v is not modified.
     Vector w = v * 5;
     Vector w = v / 5;
 
-    Vector w = v + v2;
-    Vector w = v - v2;
-    Vector w = v * v2;
+    Vector w = v + v2;   // Element-wise addition, subtraction, 
+    Vector w = v - v2;   // multiplication and division. v and v2
+    Vector w = v * v2;   // are not modified.
     Vector w = v / v2;
