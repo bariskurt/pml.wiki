@@ -1,4 +1,4 @@
-## Vector Construction
+## Construction
 
     Vector v;                   // Empty vector
     
