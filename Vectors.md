@@ -52,6 +52,8 @@
     Vector w = v * v2;   // are not modified.
     Vector w = v / v2;
 
+    double d = Dot(v1,v2);  // Dot product of two vectors.
+
 ## Save / Load / Print
 
     std::cout << v1;         // Prints vector to stream cout.
@@ -60,3 +62,23 @@
 
     Vector v2 = Vector::Load(“filename.txt”) // Creates a new vector from file.
 
+## Utilities
+
+    double d = Min(v);              // Minimum element
+    double d = Max(v);              // Maximum element
+    double d = Sum(v);              // Sum of elements
+
+    v.log();                        // In-place logarithm
+    Vector v2 = Log(v);             // Logarithm 
+
+    v.exp();                        // In-place exponentiation
+    Vector v2 = Exp(v);             // Exponentiation
+
+    v.psi();                        // In-place DiGamma function
+    Vector v2 = Psi(v);             // DiGamma function
+
+    v.normalize();                  // In-place normalization
+    Vector v2 = Normalize(v);       // Normalization
+
+    v.normalize_exp();              // In-place normalize-exp
+    Vector v2 = Normalize_Exp(v);   // Normalize_Exp
